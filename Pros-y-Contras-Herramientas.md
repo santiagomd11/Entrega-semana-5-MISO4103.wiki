@@ -11,3 +11,4 @@ El uso de Gherkin hace que la prueba y lo que se espera de la misma sea legible,
 |PROS|CONTRAS|
 |-------------------------------|-----------------------------|
 |Es posible usar las propiedades de cada elemento para ubicarlo, gracias a esto el resultado de las pruebas es el mismo sin importar el tamaño de la ventana que se está ejecutando| La función de screenshot solo captura una parte de la pantalla, en caso de que se necesite capturar una pantalla grande habría que tomar varios screenshots|
+|La herramienta cuenta con una amplia documentación y cantidad de usuarios, lo cual facilita la resolución de errores y dudas | En algunos casos, los ids de un elemento pueden cambiar si éste es editado y causar que las pruebas fallen|
