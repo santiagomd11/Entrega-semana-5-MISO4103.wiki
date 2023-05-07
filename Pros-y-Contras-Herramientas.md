@@ -5,3 +5,9 @@
 |Es posible detectar bugs complejos relacionados con la lógica de negocio o con flujos de la aplicación           |Dado que se ejecutan varias pruebas en paralelo abriendo el navegador varias veces es necesario tener una máquina con buenos recursos especialmente si las pruebas son muy extensas      
 Es posible reutilizar los pasos creados previamente en otras pruebas sin necesidad de escribir más código    |  La ejecución de las pruebas puede tomar más tiempo debido a la necesidad de ejecutar el navegador y todos los recursos de la aplicación 
 El uso de Gherkin hace que la prueba y lo que se espera de la misma sea legible, lo cual facilita la colaboración con otros miembros del equipo e incluso con miembros no técnicos | Algunos elementos pueden ser dificiles de seleccionar mediante css, o también puede resultar dificil el interactuar con componentes muy complejos como los componentes de carga de archivos, calendarios entre otros.
+
+## PLAYWRIGHT
+
+|PROS|CONTRAS|
+|-------------------------------|-----------------------------|
+|Es posible usar las propiedades de cada elemento para ubicarlo, gracias a esto el resultado de las pruebas es el mismo sin importar el tamaño de la ventana que se está ejecutando| La función de screenshot solo captura una parte de la pantalla, en caso de que se necesite capturar una pantalla grande habría que tomar varios screenshots|
