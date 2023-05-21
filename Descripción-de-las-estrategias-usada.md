@@ -8,4 +8,14 @@ Está estrategia de datos se usa para definir un conjunto predefinido de datos q
 Para posteriormente implementarla en Gherkin de la siguiente forma: 
 ![image](https://github.com/santiagomd11/Entrega-semana-5-MISO4103/assets/124107899/f0103834-5af7-4e4e-b65e-a2a475f2955b)
 ![image](https://github.com/santiagomd11/Entrega-semana-5-MISO4103/assets/124107899/9ecb5dca-3e7d-4ec4-920b-8e01476433a9)
-Donde se puede observar que se busca dentro del archivo del data pool el dato especificado en Gherkin y luego simplmente se setea donde es requerido
+Donde se puede observar que se busca dentro del archivo del data pool el dato especificado en Gherkin y luego simplmente se setea donde es requerido, esta estrategia es útil sin embargo, es un poco complejo encontrar casos de límite o atípicos pues la información ya está definida.
+
+## pool de datos (pseudo) aleatorio dinámico
+
+Esta estrategia se basa en generar datos de manera dinámica durante la ejecución de las pruebas, con el fin de diversificar los inputs y explorar diferentes combinaciones y valores. Para implementar esta estrategia, se sigue un enfoque que implica definir un objeto que contenga todos los "pools" de datos a utilizar. Luego, se utiliza una herramienta como Faker para generar los distintos tipos de datos necesarios en cada caso de prueba.
+
+La generación de datos se adapta a las necesidades específicas de cada "pool", ya que cada prueba requiere datos particulares, como direcciones de correo electrónico, contraseñas o texto. Al utilizar Faker u otras herramientas similares, se pueden generar datos realistas y válidos de forma automatizada, ahorrando tiempo y esfuerzo en la creación manual de datos de prueba.![image](https://github.com/santiagomd11/Entrega-semana-5-MISO4103/assets/124107899/d617d0cb-97bd-48c6-a09e-5d4b62e87de1)
+Luego simplemente se llama a la información del pool generado y se incluye en los inputs de la prueba
+![image](https://github.com/santiagomd11/Entrega-semana-5-MISO4103/assets/124107899/b3804ae1-4da7-4e59-baea-ed821cab5dd1)
+
+
