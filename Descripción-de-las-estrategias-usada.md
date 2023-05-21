@@ -18,4 +18,10 @@ La generación de datos se adapta a las necesidades específicas de cada "pool",
 Luego simplemente se llama a la información del pool generado y se incluye en los inputs de la prueba
 ![image](https://github.com/santiagomd11/Entrega-semana-5-MISO4103/assets/124107899/b3804ae1-4da7-4e59-baea-ed821cab5dd1)
 
+## escenario aleatorio.
+Esta estrategia se basa en generar los datos directamente de una forma dinámica sin pools, ni nada al igual que la estrategia anterior permite dinamizar y diversificar los inputs para explorar distintas combinaciones, en este caso también se implemento Faker para de esta forma generar los datos pues est{a librería genera datos de forma realista y que ya de por sí son válidos. Para implementarlo en Kraken se implemento directamente en cada instrucción faker y se guardo en un objeto con escenarios para cada feature y caso de prueba,
+![image](https://github.com/santiagomd11/Entrega-semana-5-MISO4103/assets/124107899/d8eee47f-d6a2-436d-8021-436615d26a9f)
+![image](https://github.com/santiagomd11/Entrega-semana-5-MISO4103/assets/124107899/110f2e85-5e4e-4fa5-b61b-b4732e87dda8)
+
+
 
