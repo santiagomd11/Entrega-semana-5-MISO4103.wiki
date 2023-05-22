@@ -27,6 +27,11 @@ Esta estrategia se basa en generar los datos directamente de una forma dinámica
 # Playwright
 
 ## pool de datos a-priori
+Para esta estrategia de pruebas se usan datos generados que fueron diseñados con ayuda de mockarro, para ello se usaron para unos escenarios el archivo pool.json y para el otro MockData.json. Estos datos son fijos en cada ejecución de las pruebas puesto que la información de estos JSON no cambian.
+
+![image](https://github.com/santiagomd11/Entrega-semana-5-MISO4103/assets/123957494/89ae98fb-56d0-4a02-85cd-c21cfd4adcd6)
+
+![image](https://github.com/santiagomd11/Entrega-semana-5-MISO4103/assets/123957494/1764b729-4aaa-4ba4-b856-15cedcec3a09)
 
 
 ## pool de datos (pseudo) aleatorio dinámico
