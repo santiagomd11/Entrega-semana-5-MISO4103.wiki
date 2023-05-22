@@ -35,6 +35,13 @@ Para esta estrategia de pruebas se usan datos generados que fueron diseñados co
 
 
 ## pool de datos (pseudo) aleatorio dinámico
+En esta estrategia de pruebas se usó faker para llenar el pool.json en cada ejecución de la prueba y así hacer que el pool de datos fuera dinámico, además se usó una función para que la obtención de este dato en el pool fuera aleatorio. Es por ello que el pool inicia vacío en cada ejecución de la prueba, se llena con los datos faker y al finalizar la prueba se deja el pool vacío.
+
+![image](https://github.com/santiagomd11/Entrega-semana-5-MISO4103/assets/123957494/c0f12a47-cdf2-4c20-bd6c-247b88615a4a)
+
+![image](https://github.com/santiagomd11/Entrega-semana-5-MISO4103/assets/123957494/6ccd5169-b759-48cb-bd6a-88ae4c232f84)
+
+![image](https://github.com/santiagomd11/Entrega-semana-5-MISO4103/assets/123957494/e1997e20-4378-49e9-9f22-c323ec1b2e72)
 
 
 ## escenario aleatorio.
