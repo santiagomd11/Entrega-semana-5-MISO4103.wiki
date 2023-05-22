@@ -45,4 +45,7 @@ En esta estrategia de pruebas se usó faker para llenar el pool.json en cada eje
 
 
 ## escenario aleatorio.
+En esta estrategia se utilizó faker para generar los datos aleatorios pero sin el uso de pool, ya que al simularse un escenario con datos aleatorios, el faker se pasó directo sobre los inputs.
+
+![image](https://github.com/santiagomd11/Entrega-semana-5-MISO4103/assets/123957494/f67a7943-02ba-43f6-80bb-c1d9fc86a832)
 
