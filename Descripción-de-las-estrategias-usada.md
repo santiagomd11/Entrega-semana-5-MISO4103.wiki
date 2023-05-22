@@ -24,4 +24,13 @@ Esta estrategia se basa en generar los datos directamente de una forma dinámica
 ![image](https://github.com/santiagomd11/Entrega-semana-5-MISO4103/assets/124107899/110f2e85-5e4e-4fa5-b61b-b4732e87dda8)
 
 
+# Playwright
+
+## pool de datos a-priori
+
+
+## pool de datos (pseudo) aleatorio dinámico
+
+
+## escenario aleatorio.
 
